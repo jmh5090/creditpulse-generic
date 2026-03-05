@@ -284,9 +284,9 @@ const CONVERSATION_STAGES = [
         id: "stage1-task1",
         label: "Confirm your client's eligibility",
         context: "Must be C-corp, partnership, or eligible LLC with federal tax liability. §6418 enables a simple one-time transfer — no partnership or tax equity structure required.",
-        linkLabel: "Eligibility requirements",
-        linkTarget: "https://www.cruxclimate.com",
-        linkType: "external",
+        linkLabel: null,
+        linkTarget: null,
+        linkType: null,
         conditional: null,
       },
       {
@@ -318,18 +318,18 @@ const CONVERSATION_STAGES = [
         id: "stage2-task1",
         label: "Identify the right credit type",
         context: "§45X (manufacturing) is most liquid. §48E (clean electricity) is the largest segment. §45Z and §45Q offer steeper discounts for clients with higher risk tolerance.",
-        linkLabel: "Compare credit types",
-        linkTarget: "https://www.cruxclimate.com",
-        linkType: "external",
+        linkLabel: null,
+        linkTarget: null,
+        linkType: null,
         conditional: null,
       },
       {
         id: "stage2-task2",
         label: "Choose ITC vs PTC structure",
         context: "ITC: single-year, one-time transfer, simpler. PTC: multi-year strips with better economics but requires stable tax position. Predictability of your client's liability is the key driver.",
-        linkLabel: "View §48E analysis",
-        linkTarget: "https://www.cruxclimate.com",
-        linkType: "external",
+        linkLabel: null,
+        linkTarget: null,
+        linkType: null,
         conditional: null,
       },
       {
@@ -455,10 +455,10 @@ const CONVERSATION_STAGES = [
       {
         id: "stage5-task2",
         label: "Explore available credits on a marketplace",
-        context: "Platforms like Crux Climate aggregate listings from verified sellers with standardized documentation and due diligence support.",
-        linkLabel: "Explore credits on Crux",
-        linkTarget: "https://www.cruxclimate.com",
-        linkType: "external",
+        context: "Tax credit marketplaces aggregate listings from verified sellers with standardized documentation and due diligence support.",
+        linkLabel: null,
+        linkTarget: null,
+        linkType: null,
         conditional: null,
       },
       {
@@ -1951,17 +1951,6 @@ function RegModal({ item, onClose, onNavigate }) {
 // COMPONENTS
 // ═══════════════════════════════════════════════════════════
 
-function CruxLogo({ height = 22 }) {
-  return (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584.84 235.63" style={{ height, width: "auto", display: "block" }} fill={COLOR.text}>
-      <polygon points="181 14.39 164.79 14.39 164.79 54.62 143.99 54.62 129.28 39.91 157.73 11.46 146.26 0 117.81 28.45 89.37 0 77.9 11.46 106.35 39.91 91.64 54.62 70.84 54.62 70.84 14.39 54.62 14.39 54.62 54.62 14.39 54.62 14.39 70.83 54.62 70.83 54.62 91.64 39.91 106.35 11.46 77.9 0 89.37 28.45 117.81 0 146.26 11.46 157.72 39.91 129.28 54.62 143.99 54.62 164.79 14.39 164.79 14.39 181 54.62 181 54.62 221.24 70.84 221.24 70.84 181 91.64 181 106.35 195.72 77.9 224.16 89.37 235.63 117.81 207.18 146.26 235.63 157.73 224.16 129.28 195.72 143.99 181 164.79 181 164.79 221.24 181 221.24 181 181 221.24 181 221.24 164.79 181.01 164.79 181.01 134.63 164.8 134.63 164.8 159 164.79 159 164.79 164.79 164.79 164.79 160.2 164.79 160.2 164.79 137.27 164.79 137.27 164.79 121.06 181 117.81 184.25 114.57 181 98.35 164.79 98.35 164.79 75.43 164.79 75.43 164.79 70.84 164.79 70.84 164.79 70.84 137.27 54.62 121.06 54.62 121.06 51.38 117.81 70.84 98.35 70.84 70.83 70.84 70.83 75.43 70.83 75.43 70.83 98.35 70.83 98.35 70.83 114.57 54.62 117.81 51.37 121.06 54.62 137.27 70.83 137.27 70.83 160.2 70.83 160.2 70.83 164.79 70.83 164.79 70.83 164.79 77.91 164.8 77.91 164.8 101 181.01 101 181.01 70.83 221.24 70.83 221.24 54.62 181 54.62 181 14.39"/>
-      <path d="m245.55,117.88c0-28.91,17.83-49.18,46.55-49.18,23.84,0,37.35,14.27,41.11,32.1l-15.77,3c-2.82-10.89-8.45-21.59-25.34-21.59-10.7,0-17.46,3.19-21.77,8.82-4.69,6.38-6.19,15.77-6.19,26.84,0,21.21,5.26,35.66,27.97,35.66,14.45,0,21.96-5.63,25.53-19.15l15.95,1.69c-3.38,18.96-19.71,30.97-41.48,30.97-28.72,0-46.55-18.39-46.55-49.18Z"/>
-      <path d="m397.51,68.7l-.38,15.95c-1.13-.19-2.63-.19-4.32-.19-17.83,0-30.78,5.63-30.78,35.85v44.49h-16.89v-93.85h16.89v16.52c2.63-9.01,13.7-17.46,29.09-18.58,1.5-.19,5.07-.19,6.38-.19Z"/>
-      <path d="m470.88,70.95h16.89v93.85h-16.89v-14.08c-5.07,10.7-15.58,16.33-28.91,16.33-12.2,0-21.02-3.38-27.78-10.51-7.32-7.7-7.51-19.52-7.51-29.47v-56.12h17.46v55.18c0,8.63-.19,15.95,5.44,21.4,5.44,5.26,11.64,5.44,17.08,5.44,8.45,0,24.21-2.06,24.21-29.28v-52.74Z"/>
-      <path d="m549.55,115.82l35.29,48.99h-18.21l-15.58-22.15c-3.38-4.88-7.7-12.01-10.14-15.95-2.25,3.57-6.95,11.07-10.32,15.95l-15.58,22.15h-18.21l35.29-48.99-32.47-44.86h18.21l15.2,21.21c3.19,4.5,6.01,9.2,7.88,12.2,2.06-3.19,4.88-7.7,8.07-12.2l14.83-21.21h18.39l-32.66,44.86Z"/>
-    </svg>
-  );
-}
 
 function FadeIn({ children, delay = 0, style = {} }) {
   const [visible, setVisible] = useState(false);
@@ -1997,8 +1986,8 @@ function FadeIn({ children, delay = 0, style = {} }) {
 // a frosted-glass blur feels like a preview.
 
 // ── Access Modal ──
-// PMM rationale: Instead of linking to the Crux homepage (low-intent), clicking blurred
-// data opens an email capture modal. This converts curiosity into a qualified lead.
+// PMM rationale: Clicking blurred data opens an email capture modal instead of an external
+// link. This converts curiosity into a qualified lead.
 // The modal is non-aggressive: user initiated the click, × close and click-outside both
 // dismiss, and localStorage remembers submission so it only asks once.
 function AccessModal({ onClose }) {
@@ -2106,7 +2095,7 @@ function AccessModal({ onClose }) {
               fontSize: 14, color: COLOR.textSecondary, lineHeight: 1.55,
               margin: "0 0 20px",
             }}>
-              Enter your email to request access to the Crux platform — real-time pricing, verified counterparties, and market analytics.
+              Enter your email to request access — real-time pricing, verified counterparties, and market analytics.
             </p>
             <form onSubmit={handleSubmit}>
               <input
@@ -2283,7 +2272,7 @@ function DataBanner({ onRequestAccess }) {
         fontFamily: FONT.body,
         letterSpacing: "0.01em",
       }}>
-        Pricing data powered by Crux
+        Pricing data powered by market intelligence
       </span>
       <span style={{
         fontSize: 12,
@@ -2477,7 +2466,7 @@ function PricingChart({ detail }) {
 }
 
 // PMM rationale: MetricCard labels (PRICING, MARKET SHARE, DEAL TIMELINE) stay visible
-// on deep dive pages — they show the shape of data Crux has. Values blur → platform CTA.
+// on deep dive pages — they show the shape of available data. Values blur → platform CTA.
 function MetricCard({ label, value, sublabel, style = {}, onRequestAccess }) {
   return (
     <div style={{
@@ -2987,7 +2976,7 @@ function DeepDive({ creditKey, onBack, backLabel = "Back to results", onNavigate
             {/* Pricing */}
             {/* PMM rationale: The entire pricing chart is blurred — it's pure transaction-grade
                 data. The section label and IG/Non-IG labels stay visible so users see the
-                structure of data Crux has. The blur creates desire. The platform CTA captures it. */}
+                structure of available data. The blur creates desire. The platform CTA captures it. */}
             <div style={{
               background: COLOR.card, border: `1px solid ${COLOR.border}`,
               borderRadius: 10, padding: "22px", marginBottom: 16,
@@ -3002,7 +2991,7 @@ function DeepDive({ creditKey, onBack, backLabel = "Back to results", onNavigate
 
             {/* Cross-credit comparison */}
             {/* PMM rationale: The cross-credit comparison table is almost entirely blurred —
-                this is the clearest demonstration of Crux's data depth. Column headers (§45X,
+                this is the clearest demonstration of data depth. Column headers (§45X,
                 §48E, §45Z, §45Q) and row labels (Pricing, Risk, Mkt Share, Timeline) stay
                 visible to show the shape of the data. Risk values ("Low", "Moderate",
                 "Elevated") are qualitative assessments, not data — so they stay visible.
@@ -3063,7 +3052,7 @@ function DeepDive({ creditKey, onBack, backLabel = "Back to results", onNavigate
                             borderBottom: `1px solid ${COLOR.borderSubtle}`,
                           }}>
                             {/* PMM rationale: Risk values are qualitative assessments ("Low",
-                                "Moderate", "Elevated") — these are Crux's analytical opinions,
+                                "Moderate", "Elevated") — these are qualitative analytical opinions,
                                 not data. Everything else is proprietary. */}
                             {isRiskRow ? (
                               <span>{val}</span>
@@ -4228,8 +4217,7 @@ function LandingPage({ onStartAssessment, onBrowse, onFeocCheck }) {
         borderBottom: `1px solid ${COLOR.border}`,
       }}>
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-          <CruxLogo height={26} />
-          <span style={{
+                    <span style={{
             fontSize: 14, fontWeight: 500, color: COLOR.textTertiary,
             letterSpacing: "0.02em", fontFamily: FONT.body,
           }}>
@@ -4533,7 +4521,7 @@ function BrowseDashboard({ onNavigate, onRequestAccess, onStartAssessment }) {
 }
 
 // PMM rationale: Advisor-focused CTA. "Give your client access to the market leader"
-// reinforces Crux's dominance. The ~80% market share claim is the differentiator.
+// reinforces platform value. Deep transaction data is the differentiator.
 function PlatformBridgeCTA({ onRequestAccess }) {
   const [hov, setHov] = useState(false);
   const [hovSecondary, setHovSecondary] = useState(false);
@@ -4549,7 +4537,7 @@ function PlatformBridgeCTA({ onRequestAccess }) {
           fontSize: 11, fontWeight: 700, letterSpacing: "0.08em",
           color: "#4B5563", textTransform: "uppercase", marginBottom: 10,
         }}>
-          CRUX PLATFORM
+          PLATFORM
         </div>
         <div style={{
           fontFamily: FONT.display, fontSize: 21, fontWeight: 600,
@@ -4561,7 +4549,7 @@ function PlatformBridgeCTA({ onRequestAccess }) {
           fontSize: 14, color: "#6B7280", lineHeight: 1.6,
           margin: "0 0 18px", maxWidth: 600,
         }}>
-          Crux processes ~80% of all tax credit transfers. Connect your client with verified sellers, real-time pricing, and deal execution — backed by the industry's deepest transaction data.
+          Connect your client with verified sellers, real-time pricing, and deal execution — backed by deep transaction data.
         </p>
         <div style={{ display: "flex", alignItems: "center", gap: 14, flexWrap: "wrap" }}>
           <button
@@ -4578,7 +4566,7 @@ function PlatformBridgeCTA({ onRequestAccess }) {
               transition: "background 0.15s",
             }}
           >
-            Explore Crux for advisors →
+            Explore the platform →
           </button>
           <button
             onClick={() => { if (onRequestAccess) onRequestAccess(); }}
@@ -4918,15 +4906,7 @@ function ConversationGuide({ inputs, onNavigate, browseMode = false }) {
               Reset checklist
             </button>
             <span style={{ fontSize: 13, color: COLOR.textTertiary }}>
-              Ready to start a transaction?{" "}
-              <a
-                href="https://www.cruxclimate.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{ color: COLOR.gold, fontWeight: 600, textDecoration: "none" }}
-              >
-                Explore credits on Crux →
-              </a>
+              Ready to start a transaction?
             </span>
           </div>
         </div>
@@ -6063,8 +6043,8 @@ export default function CreditPulse() {
   const [showAccessModal, setShowAccessModal] = useState(false);
   const ref = useRef(null);
 
-  // PMM rationale: Clicking blurred data opens an email capture modal instead of linking
-  // to the Crux homepage. Converts curiosity into a qualified platform interest lead.
+  // PMM rationale: Clicking blurred data opens an email capture modal.
+  // Converts curiosity into a qualified platform interest lead.
   const openAccessModal = () => setShowAccessModal(true);
 
   // Sync hash → view on browser back/forward
@@ -6247,8 +6227,7 @@ export default function CreditPulse() {
             borderBottom: `1px solid ${COLOR.border}`,
           }}>
             <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-              <CruxLogo height={26} />
-              <span style={{
+                            <span style={{
                 fontSize: 14, fontWeight: 500, color: COLOR.textTertiary,
                 letterSpacing: "0.02em", fontFamily: FONT.body,
               }}>
@@ -6294,8 +6273,7 @@ export default function CreditPulse() {
             borderBottom: `1px solid ${COLOR.border}`,
           }}>
             <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-              <CruxLogo height={26} />
-              <span style={{
+                            <span style={{
                 fontSize: 14, fontWeight: 500, color: COLOR.textTertiary,
                 letterSpacing: "0.02em", fontFamily: FONT.body,
               }}>
@@ -6346,8 +6324,7 @@ export default function CreditPulse() {
             }}
             onClick={(isDeepDive || isFeoc) ? backHandler : undefined}
           >
-            <CruxLogo height={26} />
-            <span style={{
+                        <span style={{
               fontSize: 14, fontWeight: 500, color: COLOR.textTertiary,
               letterSpacing: "0.02em", fontFamily: FONT.body,
             }}>
